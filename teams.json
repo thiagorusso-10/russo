@@ -1,0 +1,2658 @@
+[
+    {
+        "name": "Brasil",
+        "country_code": "BRA",
+        "color": [
+            255,
+            255,
+            0
+        ],
+        "players": [
+            {
+                "name": "Guitta",
+                "position": "GOL",
+                "attack": 30,
+                "defense": 94,
+                "stamina": 88,
+                "technique": 75,
+                "experience": 95
+            },
+            {
+                "name": "Diego Roncáglio",
+                "position": "GOL",
+                "attack": 28,
+                "defense": 92,
+                "stamina": 86,
+                "technique": 72,
+                "experience": 90
+            },
+            {
+                "name": "Dyego Zuffo",
+                "position": "FIXO",
+                "attack": 78,
+                "defense": 92,
+                "stamina": 90,
+                "technique": 88,
+                "experience": 94
+            },
+            {
+                "name": "Marlon",
+                "position": "FIXO",
+                "attack": 75,
+                "defense": 90,
+                "stamina": 89,
+                "technique": 85,
+                "experience": 88
+            },
+            {
+                "name": "Marcel",
+                "position": "ALA",
+                "attack": 88,
+                "defense": 75,
+                "stamina": 92,
+                "technique": 94,
+                "experience": 85
+            },
+            {
+                "name": "Leandro Lino",
+                "position": "ALA",
+                "attack": 90,
+                "defense": 72,
+                "stamina": 91,
+                "technique": 95,
+                "experience": 86
+            },
+            {
+                "name": "Ferrão",
+                "position": "PIVO",
+                "attack": 95,
+                "defense": 60,
+                "stamina": 85,
+                "technique": 90,
+                "experience": 92
+            },
+            {
+                "name": "Pito",
+                "position": "PIVO",
+                "attack": 94,
+                "defense": 62,
+                "stamina": 90,
+                "technique": 92,
+                "experience": 91
+            }
+        ]
+    },
+    {
+        "name": "Espanha",
+        "country_code": "ESP",
+        "color": [
+            255,
+            0,
+            0
+        ],
+        "players": [
+            {
+                "name": "Jesús Herrero",
+                "position": "GOL",
+                "attack": 32,
+                "defense": 93,
+                "stamina": 87,
+                "technique": 78,
+                "experience": 94
+            },
+            {
+                "name": "Chemi",
+                "position": "GOL",
+                "attack": 29,
+                "defense": 90,
+                "stamina": 85,
+                "technique": 74,
+                "experience": 88
+            },
+            {
+                "name": "Boyis",
+                "position": "FIXO",
+                "attack": 76,
+                "defense": 91,
+                "stamina": 91,
+                "technique": 84,
+                "experience": 90
+            },
+            {
+                "name": "José Raya",
+                "position": "FIXO",
+                "attack": 74,
+                "defense": 89,
+                "stamina": 88,
+                "technique": 82,
+                "experience": 87
+            },
+            {
+                "name": "Mellado",
+                "position": "ALA",
+                "attack": 87,
+                "defense": 78,
+                "stamina": 90,
+                "technique": 93,
+                "experience": 88
+            },
+            {
+                "name": "Pol",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 76,
+                "stamina": 89,
+                "technique": 91,
+                "experience": 89
+            },
+            {
+                "name": "Cecilio",
+                "position": "PIVO",
+                "attack": 92,
+                "defense": 65,
+                "stamina": 86,
+                "technique": 89,
+                "experience": 88
+            },
+            {
+                "name": "Adrián Rivera",
+                "position": "PIVO",
+                "attack": 90,
+                "defense": 63,
+                "stamina": 84,
+                "technique": 88,
+                "experience": 86
+            }
+        ]
+    },
+    {
+        "name": "Argentina",
+        "country_code": "ARG",
+        "color": [
+            135,
+            206,
+            235
+        ],
+        "players": [
+            {
+                "name": "Cristian Borruto",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 91,
+                "stamina": 85,
+                "technique": 70,
+                "experience": 93
+            },
+            {
+                "name": "Angel Claudino",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 89,
+                "stamina": 84,
+                "technique": 68,
+                "experience": 87
+            },
+            {
+                "name": "Kevin Arrieta",
+                "position": "FIXO",
+                "attack": 77,
+                "defense": 90,
+                "stamina": 90,
+                "technique": 86,
+                "experience": 91
+            },
+            {
+                "name": "Alan Brandi",
+                "position": "FIXO",
+                "attack": 80,
+                "defense": 88,
+                "stamina": 89,
+                "technique": 87,
+                "experience": 92
+            },
+            {
+                "name": "Matías Lucuix",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 80,
+                "stamina": 88,
+                "technique": 90,
+                "experience": 95
+            },
+            {
+                "name": "Lucas Bolo",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 78,
+                "stamina": 87,
+                "technique": 89,
+                "experience": 88
+            },
+            {
+                "name": "Constantino Vaporaki",
+                "position": "PIVO",
+                "attack": 91,
+                "defense": 68,
+                "stamina": 87,
+                "technique": 89,
+                "experience": 94
+            },
+            {
+                "name": "Fernando Wilhelm",
+                "position": "PIVO",
+                "attack": 89,
+                "defense": 70,
+                "stamina": 88,
+                "technique": 88,
+                "experience": 96
+            }
+        ]
+    },
+    {
+        "name": "Portugal",
+        "country_code": "POR",
+        "color": [
+            165,
+            42,
+            42
+        ],
+        "players": [
+            {
+                "name": "Edu Sousa",
+                "position": "GOL",
+                "attack": 31,
+                "defense": 92,
+                "stamina": 86,
+                "technique": 76,
+                "experience": 92
+            },
+            {
+                "name": "André Correia",
+                "position": "GOL",
+                "attack": 28,
+                "defense": 88,
+                "stamina": 84,
+                "technique": 73,
+                "experience": 85
+            },
+            {
+                "name": "João Matos",
+                "position": "FIXO",
+                "attack": 78,
+                "defense": 93,
+                "stamina": 91,
+                "technique": 87,
+                "experience": 97
+            },
+            {
+                "name": "André Coelho",
+                "position": "FIXO",
+                "attack": 80,
+                "defense": 90,
+                "stamina": 90,
+                "technique": 86,
+                "experience": 89
+            },
+            {
+                "name": "Pany Varela",
+                "position": "ALA",
+                "attack": 92,
+                "defense": 80,
+                "stamina": 93,
+                "technique": 96,
+                "experience": 91
+            },
+            {
+                "name": "Bruno Coelho",
+                "position": "ALA",
+                "attack": 89,
+                "defense": 78,
+                "stamina": 89,
+                "technique": 92,
+                "experience": 90
+            },
+            {
+                "name": "Tiago Brito",
+                "position": "PIVO",
+                "attack": 91,
+                "defense": 65,
+                "stamina": 88,
+                "technique": 89,
+                "experience": 90
+            },
+            {
+                "name": "Zicky Té",
+                "position": "PIVO",
+                "attack": 94,
+                "defense": 68,
+                "stamina": 90,
+                "technique": 91,
+                "experience": 86
+            }
+        ]
+    },
+    {
+        "name": "Itália",
+        "country_code": "ITA",
+        "color": [
+            55,
+            133,
+            193
+        ],
+        "players": [
+            {
+                "name": "Lorenzo Pietrangelo",
+                "position": "GOL",
+                "attack": 27,
+                "defense": 88,
+                "stamina": 84,
+                "technique": 71,
+                "experience": 85
+            },
+            {
+                "name": "Jurij Bellobuono",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 86,
+                "stamina": 82,
+                "technique": 69,
+                "experience": 80
+            },
+            {
+                "name": "Carmelo Musumeci",
+                "position": "FIXO",
+                "attack": 74,
+                "defense": 87,
+                "stamina": 88,
+                "technique": 83,
+                "experience": 88
+            },
+            {
+                "name": "Gennaro Galletto",
+                "position": "FIXO",
+                "attack": 72,
+                "defense": 85,
+                "stamina": 86,
+                "technique": 81,
+                "experience": 84
+            },
+            {
+                "name": "Gabriel Motta",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 76,
+                "stamina": 89,
+                "technique": 90,
+                "experience": 86
+            },
+            {
+                "name": "Alex Merlim",
+                "position": "ALA",
+                "attack": 89,
+                "defense": 78,
+                "stamina": 88,
+                "technique": 94,
+                "experience": 92
+            },
+            {
+                "name": "Fabricio Calderolli",
+                "position": "PIVO",
+                "attack": 90,
+                "defense": 64,
+                "stamina": 86,
+                "technique": 88,
+                "experience": 89
+            },
+            {
+                "name": "Antonino Isgrò",
+                "position": "PIVO",
+                "attack": 88,
+                "defense": 62,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 83
+            }
+        ]
+    },
+    {
+        "name": "Cazaquistão",
+        "country_code": "KAZ",
+        "color": [
+            154,
+            75,
+            143
+        ],
+        "players": [
+            {
+                "name": "Higuita",
+                "position": "GOL",
+                "attack": 45,
+                "defense": 91,
+                "stamina": 88,
+                "technique": 85,
+                "experience": 94
+            },
+            {
+                "name": "Narun Serikov",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 87,
+                "stamina": 83,
+                "technique": 70,
+                "experience": 82
+            },
+            {
+                "name": "Leo",
+                "position": "FIXO",
+                "attack": 79,
+                "defense": 88,
+                "stamina": 90,
+                "technique": 87,
+                "experience": 93
+            },
+            {
+                "name": "Douglas Junior",
+                "position": "FIXO",
+                "attack": 77,
+                "defense": 89,
+                "stamina": 91,
+                "technique": 85,
+                "experience": 91
+            },
+            {
+                "name": "Birzhan Orazov",
+                "position": "ALA",
+                "attack": 87,
+                "defense": 75,
+                "stamina": 90,
+                "technique": 89,
+                "experience": 88
+            },
+            {
+                "name": "Azat Valiullin",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 73,
+                "stamina": 88,
+                "technique": 87,
+                "experience": 86
+            },
+            {
+                "name": "Albert Akbalikov",
+                "position": "PIVO",
+                "attack": 89,
+                "defense": 63,
+                "stamina": 87,
+                "technique": 86,
+                "experience": 87
+            },
+            {
+                "name": "Dauren Tursagulov",
+                "position": "PIVO",
+                "attack": 90,
+                "defense": 65,
+                "stamina": 88,
+                "technique": 88,
+                "experience": 89
+            }
+        ]
+    },
+    {
+        "name": "Irã",
+        "country_code": "IRN",
+        "color": [
+            90,
+            200,
+            169
+        ],
+        "players": [
+            {
+                "name": "Bagher Mohammadi",
+                "position": "GOL",
+                "attack": 28,
+                "defense": 89,
+                "stamina": 85,
+                "technique": 72,
+                "experience": 88
+            },
+            {
+                "name": "Saeid Momeni",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 87,
+                "stamina": 83,
+                "technique": 70,
+                "experience": 84
+            },
+            {
+                "name": "Alireza Rafieipour",
+                "position": "FIXO",
+                "attack": 76,
+                "defense": 88,
+                "stamina": 89,
+                "technique": 84,
+                "experience": 89
+            },
+            {
+                "name": "Mohammadhossein Derakhshani",
+                "position": "FIXO",
+                "attack": 75,
+                "defense": 87,
+                "stamina": 88,
+                "technique": 83,
+                "experience": 86
+            },
+            {
+                "name": "Ali Asghar Hassanzadeh",
+                "position": "ALA",
+                "attack": 90,
+                "defense": 77,
+                "stamina": 90,
+                "technique": 93,
+                "experience": 95
+            },
+            {
+                "name": "Moslem Oladghobad",
+                "position": "ALA",
+                "attack": 88,
+                "defense": 75,
+                "stamina": 89,
+                "technique": 91,
+                "experience": 88
+            },
+            {
+                "name": "Saeid Ahmad Abbasi",
+                "position": "PIVO",
+                "attack": 92,
+                "defense": 66,
+                "stamina": 87,
+                "technique": 90,
+                "experience": 90
+            },
+            {
+                "name": "Behrouz Azimi",
+                "position": "PIVO",
+                "attack": 89,
+                "defense": 64,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 85
+            }
+        ]
+    },
+    {
+        "name": "Japão",
+        "country_code": "JPN",
+        "color": [
+            255,
+            255,
+            255
+        ],
+        "players": [
+            {
+                "name": "Higor Pires",
+                "position": "GOL",
+                "attack": 30,
+                "defense": 88,
+                "stamina": 84,
+                "technique": 75,
+                "experience": 87
+            },
+            {
+                "name": "Guilherme Kuromoto",
+                "position": "GOL",
+                "attack": 28,
+                "defense": 86,
+                "stamina": 82,
+                "technique": 72,
+                "experience": 83
+            },
+            {
+                "name": "Kentaro Ishida",
+                "position": "FIXO",
+                "attack": 73,
+                "defense": 86,
+                "stamina": 87,
+                "technique": 82,
+                "experience": 86
+            },
+            {
+                "name": "Kazuhiro Nibuya",
+                "position": "FIXO",
+                "attack": 71,
+                "defense": 84,
+                "stamina": 85,
+                "technique": 80,
+                "experience": 84
+            },
+            {
+                "name": "Tomoki Yoshikawa",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 74,
+                "stamina": 88,
+                "technique": 89,
+                "experience": 88
+            },
+            {
+                "name": "Yuta Tsutsumi",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 72,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 85
+            },
+            {
+                "name": "António Hirata",
+                "position": "PIVO",
+                "attack": 88,
+                "defense": 62,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 86
+            },
+            {
+                "name": "Sora Kanazawa",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 60,
+                "stamina": 84,
+                "technique": 85,
+                "experience": 84
+            }
+        ]
+    },
+    {
+        "name": "Ucrânia",
+        "country_code": "UKR",
+        "color": [
+            255,
+            215,
+            0
+        ],
+        "players": [
+            {
+                "name": "Kyrylo Tsypun",
+                "position": "GOL",
+                "attack": 29,
+                "defense": 89,
+                "stamina": 86,
+                "technique": 73,
+                "experience": 88
+            },
+            {
+                "name": "Yuriy Savenko",
+                "position": "GOL",
+                "attack": 27,
+                "defense": 87,
+                "stamina": 84,
+                "technique": 71,
+                "experience": 84
+            },
+            {
+                "name": "Nazar Shved",
+                "position": "FIXO",
+                "attack": 75,
+                "defense": 88,
+                "stamina": 89,
+                "technique": 84,
+                "experience": 87
+            },
+            {
+                "name": "Ihor Korsun",
+                "position": "FIXO",
+                "attack": 76,
+                "defense": 87,
+                "stamina": 90,
+                "technique": 85,
+                "experience": 89
+            },
+            {
+                "name": "Artem Fareniuk",
+                "position": "ALA",
+                "attack": 87,
+                "defense": 76,
+                "stamina": 88,
+                "technique": 89,
+                "experience": 86
+            },
+            {
+                "name": "Petro Shoturma",
+                "position": "ALA",
+                "attack": 88,
+                "defense": 77,
+                "stamina": 89,
+                "technique": 90,
+                "experience": 90
+            },
+            {
+                "name": "Danyil Abakshyn",
+                "position": "PIVO",
+                "attack": 90,
+                "defense": 64,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 87
+            },
+            {
+                "name": "Yevhenii Zhuk",
+                "position": "PIVO",
+                "attack": 89,
+                "defense": 63,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 85
+            }
+        ]
+    },
+    {
+        "name": "Paraguai",
+        "country_code": "PAR",
+        "color": [
+            122,
+            81,
+            118
+        ],
+        "players": [
+            {
+                "name": "Igor Insfrán",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 87,
+                "stamina": 83,
+                "technique": 69,
+                "experience": 86
+            },
+            {
+                "name": "Alan Rojas",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 85,
+                "stamina": 81,
+                "technique": 67,
+                "experience": 82
+            },
+            {
+                "name": "Damián Mareco",
+                "position": "FIXO",
+                "attack": 74,
+                "defense": 86,
+                "stamina": 88,
+                "technique": 83,
+                "experience": 88
+            },
+            {
+                "name": "Richard Rejala",
+                "position": "FIXO",
+                "attack": 73,
+                "defense": 85,
+                "stamina": 87,
+                "technique": 82,
+                "experience": 87
+            },
+            {
+                "name": "Javier Salas",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 75,
+                "stamina": 89,
+                "technique": 88,
+                "experience": 90
+            },
+            {
+                "name": "Hugo Martínez",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 74,
+                "stamina": 87,
+                "technique": 86,
+                "experience": 85
+            },
+            {
+                "name": "Pedro Pascottini",
+                "position": "PIVO",
+                "attack": 88,
+                "defense": 63,
+                "stamina": 86,
+                "technique": 85,
+                "experience": 87
+            },
+            {
+                "name": "Emerson Méndez",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 61,
+                "stamina": 84,
+                "technique": 84,
+                "experience": 84
+            }
+        ]
+    },
+    {
+        "name": "França",
+        "country_code": "FRA",
+        "color": [
+            0,
+            0,
+            139
+        ],
+        "players": [
+            {
+                "name": "Francis Lokoka",
+                "position": "GOL",
+                "attack": 28,
+                "defense": 86,
+                "stamina": 82,
+                "technique": 70,
+                "experience": 83
+            },
+            {
+                "name": "Thibaut Garros",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 84,
+                "stamina": 80,
+                "technique": 68,
+                "experience": 80
+            },
+            {
+                "name": "Sid Belhaj",
+                "position": "FIXO",
+                "attack": 72,
+                "defense": 85,
+                "stamina": 86,
+                "technique": 81,
+                "experience": 85
+            },
+            {
+                "name": "Souheil Mouhoudine",
+                "position": "FIXO",
+                "attack": 74,
+                "defense": 84,
+                "stamina": 87,
+                "technique": 83,
+                "experience": 86
+            },
+            {
+                "name": "Mamadou Touré",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 73,
+                "stamina": 88,
+                "technique": 87,
+                "experience": 84
+            },
+            {
+                "name": "Kévin Ramirez",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 74,
+                "stamina": 87,
+                "technique": 88,
+                "experience": 88
+            },
+            {
+                "name": "Abdessamad Mohammed",
+                "position": "PIVO",
+                "attack": 89,
+                "defense": 62,
+                "stamina": 85,
+                "technique": 87,
+                "experience": 87
+            },
+            {
+                "name": "Ayoub Saadaoui",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 60,
+                "stamina": 83,
+                "technique": 85,
+                "experience": 82
+            }
+        ]
+    },
+    {
+        "name": "Holanda",
+        "country_code": "NED",
+        "color": [
+            255,
+            165,
+            0
+        ],
+        "players": [
+            {
+                "name": "Manuel Kuyk",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 85,
+                "stamina": 81,
+                "technique": 68,
+                "experience": 82
+            },
+            {
+                "name": "David Stet",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 83,
+                "stamina": 79,
+                "technique": 66,
+                "experience": 78
+            },
+            {
+                "name": "Tevfik Ceyar",
+                "position": "FIXO",
+                "attack": 71,
+                "defense": 84,
+                "stamina": 85,
+                "technique": 80,
+                "experience": 84
+            },
+            {
+                "name": "Yordi Orriëns",
+                "position": "FIXO",
+                "attack": 70,
+                "defense": 83,
+                "stamina": 84,
+                "technique": 79,
+                "experience": 81
+            },
+            {
+                "name": "Said Bouzambou",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 72,
+                "stamina": 87,
+                "technique": 88,
+                "experience": 86
+            },
+            {
+                "name": "Jordany Martinus",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 70,
+                "stamina": 86,
+                "technique": 86,
+                "experience": 83
+            },
+            {
+                "name": "Ayoub Boukhari",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 61,
+                "stamina": 84,
+                "technique": 85,
+                "experience": 84
+            },
+            {
+                "name": "Ismail Ouaddouh",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 59,
+                "stamina": 82,
+                "technique": 83,
+                "experience": 80
+            }
+        ]
+    },
+    {
+        "name": "Bélgica",
+        "country_code": "BEL",
+        "color": [
+            128,
+            0,
+            0
+        ],
+        "players": [
+            {
+                "name": "Dries Vrancken",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 84,
+                "stamina": 80,
+                "technique": 67,
+                "experience": 81
+            },
+            {
+                "name": "Bram Meyers",
+                "position": "GOL",
+                "attack": 23,
+                "defense": 82,
+                "stamina": 78,
+                "technique": 65,
+                "experience": 77
+            },
+            {
+                "name": "Ahmed Sababti",
+                "position": "FIXO",
+                "attack": 72,
+                "defense": 83,
+                "stamina": 85,
+                "technique": 81,
+                "experience": 87
+            },
+            {
+                "name": "Ibrahim Adnane",
+                "position": "FIXO",
+                "attack": 70,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 79,
+                "experience": 82
+            },
+            {
+                "name": "Omar Rahou",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 71,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 85
+            },
+            {
+                "name": "Steven Dillien",
+                "position": "ALA",
+                "attack": 83,
+                "defense": 69,
+                "stamina": 85,
+                "technique": 85,
+                "experience": 83
+            },
+            {
+                "name": "Gréllo",
+                "position": "PIVO",
+                "attack": 88,
+                "defense": 60,
+                "stamina": 84,
+                "technique": 86,
+                "experience": 86
+            },
+            {
+                "name": "Marvin Ghislandi",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 58,
+                "stamina": 82,
+                "technique": 84,
+                "experience": 81
+            }
+        ]
+    },
+    {
+        "name": "Croácia",
+        "country_code": "HRV",
+        "color": [
+            0,
+            0,
+            255
+        ],
+        "players": [
+            {
+                "name": "Zoran Primić",
+                "position": "GOL",
+                "attack": 28,
+                "defense": 87,
+                "stamina": 83,
+                "technique": 71,
+                "experience": 86
+            },
+            {
+                "name": "Filip Bašković",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 85,
+                "stamina": 81,
+                "technique": 69,
+                "experience": 82
+            },
+            {
+                "name": "Kristian Čekol",
+                "position": "FIXO",
+                "attack": 73,
+                "defense": 86,
+                "stamina": 87,
+                "technique": 82,
+                "experience": 85
+            },
+            {
+                "name": "Duje Kustura",
+                "position": "FIXO",
+                "attack": 72,
+                "defense": 84,
+                "stamina": 86,
+                "technique": 81,
+                "experience": 83
+            },
+            {
+                "name": "Franko Jelovčić",
+                "position": "ALA",
+                "attack": 87,
+                "defense": 75,
+                "stamina": 88,
+                "technique": 89,
+                "experience": 89
+            },
+            {
+                "name": "Luka Perić",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 73,
+                "stamina": 87,
+                "technique": 88,
+                "experience": 86
+            },
+            {
+                "name": "Antonio Sekulić",
+                "position": "PIVO",
+                "attack": 89,
+                "defense": 63,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 86
+            },
+            {
+                "name": "Dario Marinović",
+                "position": "PIVO",
+                "attack": 91,
+                "defense": 65,
+                "stamina": 87,
+                "technique": 89,
+                "experience": 91
+            }
+        ]
+    },
+    {
+        "name": "Finlândia",
+        "country_code": "FIN",
+        "color": [
+            173,
+            216,
+            230
+        ],
+        "players": [
+            {
+                "name": "Juha-Matti Savolainen",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 83,
+                "stamina": 80,
+                "technique": 66,
+                "experience": 80
+            },
+            {
+                "name": "Antti Koivumäki",
+                "position": "GOL",
+                "attack": 22,
+                "defense": 81,
+                "stamina": 78,
+                "technique": 64,
+                "experience": 76
+            },
+            {
+                "name": "Jukka Kytölä",
+                "position": "FIXO",
+                "attack": 70,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 78,
+                "experience": 85
+            },
+            {
+                "name": "Jani Korpela",
+                "position": "FIXO",
+                "attack": 69,
+                "defense": 81,
+                "stamina": 83,
+                "technique": 77,
+                "experience": 82
+            },
+            {
+                "name": "Lassi Lintula",
+                "position": "ALA",
+                "attack": 83,
+                "defense": 69,
+                "stamina": 85,
+                "technique": 84,
+                "experience": 81
+            },
+            {
+                "name": "Aleksi Pirttijoki",
+                "position": "ALA",
+                "attack": 82,
+                "defense": 68,
+                "stamina": 84,
+                "technique": 83,
+                "experience": 79
+            },
+            {
+                "name": "Miika Hosio",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 59,
+                "stamina": 83,
+                "technique": 84,
+                "experience": 83
+            },
+            {
+                "name": "Iiro Vanha",
+                "position": "PIVO",
+                "attack": 85,
+                "defense": 57,
+                "stamina": 81,
+                "technique": 82,
+                "experience": 80
+            }
+        ]
+    },
+    {
+        "name": "Marrocos",
+        "country_code": "MAR",
+        "color": [
+            165,
+            42,
+            42
+        ],
+        "players": [
+            {
+                "name": "Abdelkrim Anbia",
+                "position": "GOL",
+                "attack": 27,
+                "defense": 88,
+                "stamina": 85,
+                "technique": 72,
+                "experience": 87
+            },
+            {
+                "name": "Anas Dahani",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 86,
+                "stamina": 83,
+                "technique": 70,
+                "experience": 83
+            },
+            {
+                "name": "Othmane El Idrissi",
+                "position": "FIXO",
+                "attack": 74,
+                "defense": 87,
+                "stamina": 88,
+                "technique": 83,
+                "experience": 86
+            },
+            {
+                "name": "Soufiane El-Mesrar",
+                "position": "FIXO",
+                "attack": 76,
+                "defense": 86,
+                "stamina": 89,
+                "technique": 85,
+                "experience": 89
+            },
+            {
+                "name": "Soufian Charraoui",
+                "position": "ALA",
+                "attack": 88,
+                "defense": 76,
+                "stamina": 90,
+                "technique": 91,
+                "experience": 87
+            },
+            {
+                "name": "Otmane Boumezou",
+                "position": "ALA",
+                "attack": 87,
+                "defense": 74,
+                "stamina": 88,
+                "technique": 89,
+                "experience": 85
+            },
+            {
+                "name": "Idriss Raiss El Fenni",
+                "position": "PIVO",
+                "attack": 90,
+                "defense": 63,
+                "stamina": 86,
+                "technique": 88,
+                "experience": 88
+            },
+            {
+                "name": "Bilal Bakkali",
+                "position": "PIVO",
+                "attack": 89,
+                "defense": 61,
+                "stamina": 85,
+                "technique": 87,
+                "experience": 86
+            }
+        ]
+    },
+    {
+        "name": "Tailândia",
+        "country_code": "THA",
+        "color": [
+            62,
+            178,
+            73
+        ],
+        "players": [
+            {
+                "name": "Katawut Hankampa",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 85,
+                "stamina": 82,
+                "technique": 69,
+                "experience": 84
+            },
+            {
+                "name": "Kanokkorn Saelim",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 83,
+                "stamina": 80,
+                "technique": 67,
+                "experience": 80
+            },
+            {
+                "name": "Suphawut Thueanklang",
+                "position": "FIXO",
+                "attack": 78,
+                "defense": 84,
+                "stamina": 86,
+                "technique": 85,
+                "experience": 90
+            },
+            {
+                "name": "Nattavut Madyalan",
+                "position": "FIXO",
+                "attack": 71,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 80,
+                "experience": 83
+            },
+            {
+                "name": "Jirawat Sornwichian",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 72,
+                "stamina": 87,
+                "technique": 88,
+                "experience": 88
+            },
+            {
+                "name": "Kritsada Wongkaeo",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 71,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 87
+            },
+            {
+                "name": "Apiwat Chaemcharoen",
+                "position": "PIVO",
+                "attack": 88,
+                "defense": 61,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 87
+            },
+            {
+                "name": "Lertlum Faikrua",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 59,
+                "stamina": 83,
+                "technique": 84,
+                "experience": 82
+            }
+        ]
+    },
+    {
+        "name": "Rússia",
+        "country_code": "RUS",
+        "color": [
+            0,
+            0,
+            139
+        ],
+        "players": [
+            {
+                "name": "Georgi Zamtaradze",
+                "position": "GOL",
+                "attack": 30,
+                "defense": 91,
+                "stamina": 87,
+                "technique": 74,
+                "experience": 92
+            },
+            {
+                "name": "Dmitri Putilov",
+                "position": "GOL",
+                "attack": 28,
+                "defense": 89,
+                "stamina": 85,
+                "technique": 72,
+                "experience": 88
+            },
+            {
+                "name": "Ivan Chishkala",
+                "position": "FIXO",
+                "attack": 79,
+                "defense": 90,
+                "stamina": 91,
+                "technique": 87,
+                "experience": 91
+            },
+            {
+                "name": "Artem Antoshkin",
+                "position": "FIXO",
+                "attack": 77,
+                "defense": 88,
+                "stamina": 90,
+                "technique": 85,
+                "experience": 89
+            },
+            {
+                "name": "Robinho",
+                "position": "ALA",
+                "attack": 91,
+                "defense": 78,
+                "stamina": 92,
+                "technique": 94,
+                "experience": 93
+            },
+            {
+                "name": "Sergei Abramov",
+                "position": "ALA",
+                "attack": 89,
+                "defense": 76,
+                "stamina": 90,
+                "technique": 92,
+                "experience": 94
+            },
+            {
+                "name": "Éder Lima",
+                "position": "PIVO",
+                "attack": 94,
+                "defense": 67,
+                "stamina": 88,
+                "technique": 90,
+                "experience": 95
+            },
+            {
+                "name": "Daniil Davydov",
+                "position": "PIVO",
+                "attack": 90,
+                "defense": 65,
+                "stamina": 86,
+                "technique": 88,
+                "experience": 88
+            }
+        ]
+    },
+    {
+        "name": "Sérvia",
+        "country_code": "SRB",
+        "color": [
+            54,
+            104,
+            159
+        ],
+        "players": [
+            {
+                "name": "Miodrag Aksentijević",
+                "position": "GOL",
+                "attack": 27,
+                "defense": 86,
+                "stamina": 82,
+                "technique": 70,
+                "experience": 85
+            },
+            {
+                "name": "Nemanja Momčilović",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 84,
+                "stamina": 80,
+                "technique": 68,
+                "experience": 81
+            },
+            {
+                "name": "Dragan Tomić",
+                "position": "FIXO",
+                "attack": 73,
+                "defense": 85,
+                "stamina": 86,
+                "technique": 82,
+                "experience": 86
+            },
+            {
+                "name": "Slobodan Rajčević",
+                "position": "FIXO",
+                "attack": 74,
+                "defense": 84,
+                "stamina": 87,
+                "technique": 83,
+                "experience": 88
+            },
+            {
+                "name": "Mladen Kocić",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 73,
+                "stamina": 87,
+                "technique": 88,
+                "experience": 89
+            },
+            {
+                "name": "Stefan Rakić",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 72,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 85
+            },
+            {
+                "name": "Jovan Lazarević",
+                "position": "PIVO",
+                "attack": 88,
+                "defense": 62,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 86
+            },
+            {
+                "name": "Miloš Simić",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 61,
+                "stamina": 84,
+                "technique": 85,
+                "experience": 84
+            }
+        ]
+    },
+    {
+        "name": "Rep. Tcheca",
+        "country_code": "CZE",
+        "color": [
+            118,
+            62,
+            104
+        ],
+        "players": [
+            {
+                "name": "Lukáš Němec",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 85,
+                "stamina": 81,
+                "technique": 69,
+                "experience": 83
+            },
+            {
+                "name": "Ondřej Vahala",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 83,
+                "stamina": 79,
+                "technique": 67,
+                "experience": 79
+            },
+            {
+                "name": "Michal Holý",
+                "position": "FIXO",
+                "attack": 71,
+                "defense": 84,
+                "stamina": 85,
+                "technique": 80,
+                "experience": 84
+            },
+            {
+                "name": "Tomáš Koudelka",
+                "position": "FIXO",
+                "attack": 72,
+                "defense": 83,
+                "stamina": 86,
+                "technique": 81,
+                "experience": 85
+            },
+            {
+                "name": "Radim Záruba",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 72,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 85
+            },
+            {
+                "name": "Pavel Drozd",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 71,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 83
+            },
+            {
+                "name": "Matěj Slováček",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 61,
+                "stamina": 84,
+                "technique": 85,
+                "experience": 84
+            },
+            {
+                "name": "Jan Homola",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 60,
+                "stamina": 83,
+                "technique": 84,
+                "experience": 82
+            }
+        ]
+    },
+    {
+        "name": "Colômbia",
+        "country_code": "COL",
+        "color": [
+            255,
+            215,
+            0
+        ],
+        "players": [
+            {
+                "name": "Felipe Echavarría",
+                "position": "GOL",
+                "attack": 27,
+                "defense": 86,
+                "stamina": 83,
+                "technique": 70,
+                "experience": 85
+            },
+            {
+                "name": "Camilo Gómez",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 84,
+                "stamina": 81,
+                "technique": 68,
+                "experience": 81
+            },
+            {
+                "name": "Wilmar Ramírez",
+                "position": "FIXO",
+                "attack": 73,
+                "defense": 85,
+                "stamina": 87,
+                "technique": 82,
+                "experience": 86
+            },
+            {
+                "name": "Ángellott Caro",
+                "position": "FIXO",
+                "attack": 78,
+                "defense": 86,
+                "stamina": 88,
+                "technique": 87,
+                "experience": 92
+            },
+            {
+                "name": "Jorge Cuervo",
+                "position": "ALA",
+                "attack": 86,
+                "defense": 74,
+                "stamina": 88,
+                "technique": 88,
+                "experience": 87
+            },
+            {
+                "name": "Luis Posada",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 72,
+                "stamina": 86,
+                "technique": 85,
+                "experience": 84
+            },
+            {
+                "name": "Julián Pardo",
+                "position": "PIVO",
+                "attack": 88,
+                "defense": 62,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 85
+            },
+            {
+                "name": "Eduardo Riaño",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 60,
+                "stamina": 84,
+                "technique": 84,
+                "experience": 83
+            }
+        ]
+    },
+    {
+        "name": "Eslovênia",
+        "country_code": "SVN",
+        "color": [
+            245,
+            245,
+            220
+        ],
+        "players": [
+            {
+                "name": "Nejc Berzelak",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 84,
+                "stamina": 80,
+                "technique": 67,
+                "experience": 80
+            },
+            {
+                "name": "Tjaž Lovrenčič",
+                "position": "GOL",
+                "attack": 23,
+                "defense": 82,
+                "stamina": 78,
+                "technique": 65,
+                "experience": 76
+            },
+            {
+                "name": "Igor Osredkar",
+                "position": "FIXO",
+                "attack": 72,
+                "defense": 83,
+                "stamina": 85,
+                "technique": 81,
+                "experience": 87
+            },
+            {
+                "name": "Žiga Čeh",
+                "position": "FIXO",
+                "attack": 71,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 80,
+                "experience": 83
+            },
+            {
+                "name": "Kristjan Čujec",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 71,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 86
+            },
+            {
+                "name": "Nejc Hozjan",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 70,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 84
+            },
+            {
+                "name": "Denis Totošković",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 60,
+                "stamina": 84,
+                "technique": 85,
+                "experience": 85
+            },
+            {
+                "name": "Teo Turk",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 58,
+                "stamina": 82,
+                "technique": 83,
+                "experience": 81
+            }
+        ]
+    },
+    {
+        "name": "Uzbequistão",
+        "country_code": "UZB",
+        "color": [
+            0,
+            128,
+            0
+        ],
+        "players": [
+            {
+                "name": "Sunnatjon Anvarov",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 84,
+                "stamina": 81,
+                "technique": 68,
+                "experience": 82
+            },
+            {
+                "name": "Abbos Elmurodov",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 82,
+                "stamina": 79,
+                "technique": 66,
+                "experience": 78
+            },
+            {
+                "name": "Ilkhomjon Khamroev",
+                "position": "FIXO",
+                "attack": 71,
+                "defense": 83,
+                "stamina": 85,
+                "technique": 80,
+                "experience": 85
+            },
+            {
+                "name": "Mashrab Adilov",
+                "position": "FIXO",
+                "attack": 70,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 79,
+                "experience": 82
+            },
+            {
+                "name": "Anaskhon Rakhmatov",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 71,
+                "stamina": 86,
+                "technique": 86,
+                "experience": 84
+            },
+            {
+                "name": "Khusniddin Nishonov",
+                "position": "ALA",
+                "attack": 83,
+                "defense": 70,
+                "stamina": 85,
+                "technique": 85,
+                "experience": 82
+            },
+            {
+                "name": "Akbar Usmonov",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 60,
+                "stamina": 84,
+                "technique": 84,
+                "experience": 83
+            },
+            {
+                "name": "Elbek Tulkinov",
+                "position": "PIVO",
+                "attack": 85,
+                "defense": 58,
+                "stamina": 82,
+                "technique": 83,
+                "experience": 80
+            }
+        ]
+    },
+    {
+        "name": "Vietnã",
+        "country_code": "VNM",
+        "color": [
+            154,
+            190,
+            100
+        ],
+        "players": [
+            {
+                "name": "Nguyễn Văn Hiếu",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 83,
+                "stamina": 80,
+                "technique": 67,
+                "experience": 81
+            },
+            {
+                "name": "Trần Thái Huy",
+                "position": "GOL",
+                "attack": 23,
+                "defense": 81,
+                "stamina": 78,
+                "technique": 65,
+                "experience": 77
+            },
+            {
+                "name": "Phạm Đức Hòa",
+                "position": "FIXO",
+                "attack": 70,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 79,
+                "experience": 84
+            },
+            {
+                "name": "Võ Như Thành",
+                "position": "FIXO",
+                "attack": 69,
+                "defense": 81,
+                "stamina": 83,
+                "technique": 78,
+                "experience": 81
+            },
+            {
+                "name": "Châu Đoàn Phát",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 70,
+                "stamina": 86,
+                "technique": 87,
+                "experience": 83
+            },
+            {
+                "name": "Nguyễn Minh Trí",
+                "position": "ALA",
+                "attack": 83,
+                "defense": 69,
+                "stamina": 85,
+                "technique": 86,
+                "experience": 82
+            },
+            {
+                "name": "Trần Vân Vũ",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 59,
+                "stamina": 84,
+                "technique": 85,
+                "experience": 84
+            },
+            {
+                "name": "Nguyễn Thiện Nhân",
+                "position": "PIVO",
+                "attack": 85,
+                "defense": 57,
+                "stamina": 82,
+                "technique": 83,
+                "experience": 80
+            }
+        ]
+    },
+    {
+        "name": "Egito",
+        "country_code": "EGY",
+        "color": [
+            165,
+            42,
+            42
+        ],
+        "players": [
+            {
+                "name": "Mohamed Sobhi",
+                "position": "GOL",
+                "attack": 27,
+                "defense": 85,
+                "stamina": 82,
+                "technique": 69,
+                "experience": 83
+            },
+            {
+                "name": "Ahmed Alaa",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 83,
+                "stamina": 80,
+                "technique": 67,
+                "experience": 79
+            },
+            {
+                "name": "Abdallah Elbially",
+                "position": "FIXO",
+                "attack": 72,
+                "defense": 84,
+                "stamina": 86,
+                "technique": 81,
+                "experience": 85
+            },
+            {
+                "name": "Mohamed Elshahat",
+                "position": "FIXO",
+                "attack": 71,
+                "defense": 83,
+                "stamina": 85,
+                "technique": 80,
+                "experience": 83
+            },
+            {
+                "name": "Ahmed Hashem",
+                "position": "ALA",
+                "attack": 85,
+                "defense": 72,
+                "stamina": 87,
+                "technique": 86,
+                "experience": 84
+            },
+            {
+                "name": "Mahmoud Ashour",
+                "position": "ALA",
+                "attack": 84,
+                "defense": 71,
+                "stamina": 86,
+                "technique": 85,
+                "experience": 82
+            },
+            {
+                "name": "Seif Eldin Elbadry",
+                "position": "PIVO",
+                "attack": 87,
+                "defense": 61,
+                "stamina": 85,
+                "technique": 84,
+                "experience": 83
+            },
+            {
+                "name": "Mohamed Amin",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 59,
+                "stamina": 83,
+                "technique": 83,
+                "experience": 81
+            }
+        ]
+    },
+    {
+        "name": "Angola",
+        "country_code": "ANG",
+        "color": [
+            0,
+            128,
+            0
+        ],
+        "players": [
+            {
+                "name": "Micael Gabriel",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 82,
+                "stamina": 79,
+                "technique": 66,
+                "experience": 78
+            },
+            {
+                "name": "Nelson Pereira",
+                "position": "GOL",
+                "attack": 22,
+                "defense": 80,
+                "stamina": 77,
+                "technique": 64,
+                "experience": 74
+            },
+            {
+                "name": "Osvaldo de Carvalho",
+                "position": "FIXO",
+                "attack": 69,
+                "defense": 81,
+                "stamina": 83,
+                "technique": 77,
+                "experience": 80
+            },
+            {
+                "name": "Reveldinho Santos",
+                "position": "FIXO",
+                "attack": 68,
+                "defense": 80,
+                "stamina": 82,
+                "technique": 76,
+                "experience": 78
+            },
+            {
+                "name": "Helber Garcia",
+                "position": "ALA",
+                "attack": 82,
+                "defense": 68,
+                "stamina": 84,
+                "technique": 83,
+                "experience": 79
+            },
+            {
+                "name": "Francisco Gabriel",
+                "position": "ALA",
+                "attack": 81,
+                "defense": 67,
+                "stamina": 83,
+                "technique": 82,
+                "experience": 77
+            },
+            {
+                "name": "Gaspar Celestino",
+                "position": "PIVO",
+                "attack": 85,
+                "defense": 58,
+                "stamina": 82,
+                "technique": 82,
+                "experience": 78
+            },
+            {
+                "name": "Jô Cambangula",
+                "position": "PIVO",
+                "attack": 84,
+                "defense": 56,
+                "stamina": 80,
+                "technique": 81,
+                "experience": 76
+            }
+        ]
+    },
+    {
+        "name": "Líbia",
+        "country_code": "LBY",
+        "color": [
+            93,
+            50,
+            70
+        ],
+        "players": [
+            {
+                "name": "Omar Al-Mansouri",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 83,
+                "stamina": 80,
+                "technique": 67,
+                "experience": 79
+            },
+            {
+                "name": "Khalil Ben Fredj",
+                "position": "GOL",
+                "attack": 23,
+                "defense": 81,
+                "stamina": 78,
+                "technique": 65,
+                "experience": 75
+            },
+            {
+                "name": "Ahmed Al-Fitouri",
+                "position": "FIXO",
+                "attack": 70,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 78,
+                "experience": 81
+            },
+            {
+                "name": "Marwan Ghanmi",
+                "position": "FIXO",
+                "attack": 69,
+                "defense": 81,
+                "stamina": 83,
+                "technique": 77,
+                "experience": 79
+            },
+            {
+                "name": "Mohamed Ben Amor",
+                "position": "ALA",
+                "attack": 83,
+                "defense": 69,
+                "stamina": 85,
+                "technique": 84,
+                "experience": 80
+            },
+            {
+                "name": "Nizar Al-Houni",
+                "position": "ALA",
+                "attack": 82,
+                "defense": 68,
+                "stamina": 84,
+                "technique": 83,
+                "experience": 78
+            },
+            {
+                "name": "Saad Al-Fitouri",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 59,
+                "stamina": 83,
+                "technique": 83,
+                "experience": 79
+            },
+            {
+                "name": "Hamza Dridi",
+                "position": "PIVO",
+                "attack": 85,
+                "defense": 57,
+                "stamina": 81,
+                "technique": 82,
+                "experience": 77
+            }
+        ]
+    },
+    {
+        "name": "Guatemala",
+        "country_code": "GTM",
+        "color": [
+            0,
+            128,
+            128
+        ],
+        "players": [
+            {
+                "name": "José Ardón",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 81,
+                "stamina": 78,
+                "technique": 65,
+                "experience": 77
+            },
+            {
+                "name": "Carlos López",
+                "position": "GOL",
+                "attack": 22,
+                "defense": 79,
+                "stamina": 76,
+                "technique": 63,
+                "experience": 73
+            },
+            {
+                "name": "Mario Castellanos",
+                "position": "FIXO",
+                "attack": 68,
+                "defense": 80,
+                "stamina": 82,
+                "technique": 76,
+                "experience": 79
+            },
+            {
+                "name": "Diego Ruiz",
+                "position": "FIXO",
+                "attack": 67,
+                "defense": 79,
+                "stamina": 81,
+                "technique": 75,
+                "experience": 77
+            },
+            {
+                "name": "Erick Tobar",
+                "position": "ALA",
+                "attack": 81,
+                "defense": 67,
+                "stamina": 83,
+                "technique": 82,
+                "experience": 78
+            },
+            {
+                "name": "Kevin Santizo",
+                "position": "ALA",
+                "attack": 80,
+                "defense": 66,
+                "stamina": 82,
+                "technique": 81,
+                "experience": 76
+            },
+            {
+                "name": "Jonathan Paredes",
+                "position": "PIVO",
+                "attack": 84,
+                "defense": 57,
+                "stamina": 81,
+                "technique": 81,
+                "experience": 77
+            },
+            {
+                "name": "André Archila",
+                "position": "PIVO",
+                "attack": 83,
+                "defense": 55,
+                "stamina": 79,
+                "technique": 80,
+                "experience": 75
+            }
+        ]
+    },
+    {
+        "name": "Costa Rica",
+        "country_code": "CRI",
+        "color": [
+            82,
+            90,
+            127
+        ],
+        "players": [
+            {
+                "name": "Giancarlo González",
+                "position": "GOL",
+                "attack": 25,
+                "defense": 82,
+                "stamina": 79,
+                "technique": 66,
+                "experience": 78
+            },
+            {
+                "name": "Steven Madrigal",
+                "position": "GOL",
+                "attack": 23,
+                "defense": 80,
+                "stamina": 77,
+                "technique": 64,
+                "experience": 74
+            },
+            {
+                "name": "Randall Alfaro",
+                "position": "FIXO",
+                "attack": 69,
+                "defense": 81,
+                "stamina": 83,
+                "technique": 77,
+                "experience": 80
+            },
+            {
+                "name": "Kevin Espinoza",
+                "position": "FIXO",
+                "attack": 68,
+                "defense": 80,
+                "stamina": 82,
+                "technique": 76,
+                "experience": 78
+            },
+            {
+                "name": "Jonathan McDonald",
+                "position": "ALA",
+                "attack": 82,
+                "defense": 68,
+                "stamina": 84,
+                "technique": 83,
+                "experience": 79
+            },
+            {
+                "name": "Deyver Vega",
+                "position": "ALA",
+                "attack": 81,
+                "defense": 67,
+                "stamina": 83,
+                "technique": 82,
+                "experience": 77
+            },
+            {
+                "name": "Gabriel Vargas",
+                "position": "PIVO",
+                "attack": 85,
+                "defense": 58,
+                "stamina": 82,
+                "technique": 82,
+                "experience": 78
+            },
+            {
+                "name": "Manfred Russell",
+                "position": "PIVO",
+                "attack": 84,
+                "defense": 56,
+                "stamina": 80,
+                "technique": 81,
+                "experience": 76
+            }
+        ]
+    },
+    {
+        "name": "Panamá",
+        "country_code": "PAN",
+        "color": [
+            79,
+            131,
+            88
+        ],
+        "players": [
+            {
+                "name": "Luis Mejía",
+                "position": "GOL",
+                "attack": 26,
+                "defense": 83,
+                "stamina": 80,
+                "technique": 67,
+                "experience": 79
+            },
+            {
+                "name": "Orlando Mosquera",
+                "position": "GOL",
+                "attack": 24,
+                "defense": 81,
+                "stamina": 78,
+                "technique": 65,
+                "experience": 75
+            },
+            {
+                "name": "Jaime Pimentel",
+                "position": "FIXO",
+                "attack": 70,
+                "defense": 82,
+                "stamina": 84,
+                "technique": 78,
+                "experience": 81
+            },
+            {
+                "name": "Kevin Galván",
+                "position": "FIXO",
+                "attack": 69,
+                "defense": 81,
+                "stamina": 83,
+                "technique": 77,
+                "experience": 79
+            },
+            {
+                "name": "Abdiel Ayarza",
+                "position": "ALA",
+                "attack": 83,
+                "defense": 69,
+                "stamina": 85,
+                "technique": 84,
+                "experience": 80
+            },
+            {
+                "name": "Michael Murillo",
+                "position": "ALA",
+                "attack": 82,
+                "defense": 68,
+                "stamina": 84,
+                "technique": 83,
+                "experience": 78
+            },
+            {
+                "name": "Gabriel Torres",
+                "position": "PIVO",
+                "attack": 86,
+                "defense": 59,
+                "stamina": 83,
+                "technique": 83,
+                "experience": 79
+            },
+            {
+                "name": "Rolando Blackburn",
+                "position": "PIVO",
+                "attack": 85,
+                "defense": 57,
+                "stamina": 81,
+                "technique": 82,
+                "experience": 77
+            }
+        ]
+    },
+    {
+        "name": "Ilhas Salomão",
+        "country_code": "SLB",
+        "color": [
+            174,
+            55,
+            155
+        ],
+        "players": [
+            {
+                "name": "Phillip Mango",
+                "position": "GOL",
+                "attack": 22,
+                "defense": 78,
+                "stamina": 75,
+                "technique": 62,
+                "experience": 72
+            },
+            {
+                "name": "Junior Suri",
+                "position": "GOL",
+                "attack": 20,
+                "defense": 76,
+                "stamina": 73,
+                "technique": 60,
+                "experience": 68
+            },
+            {
+                "name": "Henry Fa'arodo",
+                "position": "FIXO",
+                "attack": 65,
+                "defense": 77,
+                "stamina": 79,
+                "technique": 73,
+                "experience": 80
+            },
+            {
+                "name": "George Stevenson",
+                "position": "FIXO",
+                "attack": 64,
+                "defense": 76,
+                "stamina": 78,
+                "technique": 72,
+                "experience": 75
+            },
+            {
+                "name": "Raphael Lea'i",
+                "position": "ALA",
+                "attack": 80,
+                "defense": 65,
+                "stamina": 81,
+                "technique": 83,
+                "experience": 75
+            },
+            {
+                "name": "Javin Wae",
+                "position": "ALA",
+                "attack": 79,
+                "defense": 64,
+                "stamina": 80,
+                "technique": 82,
+                "experience": 73
+            },
+            {
+                "name": "Totori Gigini",
+                "position": "PIVO",
+                "attack": 82,
+                "defense": 54,
+                "stamina": 78,
+                "technique": 79,
+                "experience": 74
+            },
+            {
+                "name": "Frederick Kini",
+                "position": "PIVO",
+                "attack": 81,
+                "defense": 52,
+                "stamina": 76,
+                "technique": 78,
+                "experience": 72
+            }
+        ]
+    },
+    {
+        "name": "Nova Zelândia",
+        "country_code": "NZL",
+        "color": [
+            141,
+            122,
+            146
+        ],
+        "players": [
+            {
+                "name": "Dylan Manickum",
+                "position": "GOL",
+                "attack": 23,
+                "defense": 79,
+                "stamina": 76,
+                "technique": 63,
+                "experience": 74
+            },
+            {
+                "name": "Steve Ashby-Peckham",
+                "position": "GOL",
+                "attack": 21,
+                "defense": 77,
+                "stamina": 74,
+                "technique": 61,
+                "experience": 70
+            },
+            {
+                "name": "Miroslav Malivuk",
+                "position": "FIXO",
+                "attack": 66,
+                "defense": 78,
+                "stamina": 80,
+                "technique": 74,
+                "experience": 78
+            },
+            {
+                "name": "Adam Paulsen",
+                "position": "FIXO",
+                "attack": 65,
+                "defense": 77,
+                "stamina": 79,
+                "technique": 73,
+                "experience": 76
+            },
+            {
+                "name": "Jordan Ditfort",
+                "position": "ALA",
+                "attack": 80,
+                "defense": 66,
+                "stamina": 82,
+                "technique": 82,
+                "experience": 76
+            },
+            {
+                "name": "Hamish Grey",
+                "position": "ALA",
+                "attack": 79,
+                "defense": 65,
+                "stamina": 81,
+                "technique": 81,
+                "experience": 74
+            },
+            {
+                "name": "Ethan Martin",
+                "position": "PIVO",
+                "attack": 83,
+                "defense": 55,
+                "stamina": 79,
+                "technique": 80,
+                "experience": 75
+            },
+            {
+                "name": "Logan Wisnewski",
+                "position": "PIVO",
+                "attack": 82,
+                "defense": 53,
+                "stamina": 77,
+                "technique": 79,
+                "experience": 73
+            }
+        ]
+    }
+]
